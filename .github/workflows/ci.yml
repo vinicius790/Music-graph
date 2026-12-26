@@ -1,0 +1,25 @@
+name: Music Graph CI
+
+on: [push, pull_request]
+
+jobs:
+  zero-dep-matrix:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Auditoria Matematica, Testes e Geracao Zero-Install (0 pacotes pip)
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m music_graph doctor
+          python -m music_graph verify-math
+          python -W error::SyntaxWarning -m unittest discover -s tests -v
+          python -m music_graph generate-all --out ci_artifacts --no-gif
+          python -m music_graph align-dtw --audio ci_artifacts/master_mix.wav

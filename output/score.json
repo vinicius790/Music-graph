@@ -1,0 +1,553 @@
+{
+  "title": "Sunline Math Groove (Original)",
+  "bpm": 96.9999,
+  "sample_rate": 48000,
+  "loop_samples": 237526,
+  "key_signature": "F minor",
+  "layers": [
+    {
+      "name": "LEAD",
+      "events": [
+        {
+          "start_s": 0.0,
+          "duration_s": 0.42061895833333335,
+          "midi": 77,
+          "velocity": 0.9,
+          "voice": 0,
+          "vibrato": true,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 0.46391796874999996,
+          "duration_s": 0.27835078125,
+          "midi": 75,
+          "velocity": 0.8,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": 77,
+          "open_hat": false
+        },
+        {
+          "start_s": 0.9278359374999999,
+          "duration_s": 0.5257736979166666,
+          "midi": 72,
+          "velocity": 0.86,
+          "voice": 0,
+          "vibrato": true,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 1.5463932291666667,
+          "duration_s": 0.2969075,
+          "midi": 70,
+          "velocity": 0.78,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 1.8556718749999999,
+          "duration_s": 0.4824746875,
+          "midi": 72,
+          "velocity": 0.88,
+          "voice": 0,
+          "vibrato": true,
+          "slide_from_midi": 70,
+          "open_hat": false
+        },
+        {
+          "start_s": 2.4742291666666665,
+          "duration_s": 0.42061895833333335,
+          "midi": 79,
+          "velocity": 0.92,
+          "voice": 0,
+          "vibrato": true,
+          "slide_from_midi": 75,
+          "open_hat": false
+        },
+        {
+          "start_s": 2.9381471354166666,
+          "duration_s": 0.27835078125,
+          "midi": 77,
+          "velocity": 0.84,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 3.4020651041666663,
+          "duration_s": 0.5257736979166666,
+          "midi": 75,
+          "velocity": 0.86,
+          "voice": 0,
+          "vibrato": true,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 4.020622395833333,
+          "duration_s": 0.2969075,
+          "midi": 72,
+          "velocity": 0.8,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 4.329901041666666,
+          "duration_s": 0.5072169791666666,
+          "midi": 68,
+          "velocity": 0.85,
+          "voice": 0,
+          "vibrato": true,
+          "slide_from_midi": 72,
+          "open_hat": false
+        }
+      ],
+      "gain": 0.85,
+      "pan": 0.08,
+      "y_offset": 0.0,
+      "description": "Melodia principal original."
+    },
+    {
+      "name": "KICK",
+      "events": [
+        {
+          "start_s": 0.0,
+          "duration_s": 0.22,
+          "midi": 31,
+          "velocity": 0.95,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 0.9278359374999999,
+          "duration_s": 0.22,
+          "midi": 31,
+          "velocity": 0.86,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 1.7010325520833331,
+          "duration_s": 0.22,
+          "midi": 31,
+          "velocity": 0.86,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 2.4742291666666665,
+          "duration_s": 0.22,
+          "midi": 31,
+          "velocity": 0.95,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 3.4020651041666663,
+          "duration_s": 0.22,
+          "midi": 31,
+          "velocity": 0.86,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 3.8659830729166664,
+          "duration_s": 0.22,
+          "midi": 31,
+          "velocity": 0.86,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 4.484540364583333,
+          "duration_s": 0.22,
+          "midi": 31,
+          "velocity": 0.86,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        }
+      ],
+      "gain": 1.0,
+      "pan": 0.0,
+      "y_offset": 0.0,
+      "description": "Bumbo com sweep exponencial."
+    },
+    {
+      "name": "SNARE",
+      "events": [
+        {
+          "start_s": 0.6185572916666666,
+          "duration_s": 0.16,
+          "midi": 54,
+          "velocity": 0.92,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 1.8556718749999999,
+          "duration_s": 0.16,
+          "midi": 54,
+          "velocity": 0.92,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 3.0927864583333333,
+          "duration_s": 0.16,
+          "midi": 54,
+          "velocity": 0.92,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 4.329901041666666,
+          "duration_s": 0.16,
+          "midi": 54,
+          "velocity": 0.92,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        }
+      ],
+      "gain": 0.9,
+      "pan": -0.05,
+      "y_offset": 0.0,
+      "description": "Caixa em 'L' + ruido filtrado."
+    },
+    {
+      "name": "HI-HAT",
+      "events": [
+        {
+          "start_s": 0.0,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.72,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 0.3092786458333333,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.46,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 0.6185572916666666,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.72,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 0.9278359374999999,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.46,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 1.2371145833333332,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.72,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 1.5463932291666667,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.46,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 1.8556718749999999,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.72,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 2.164950520833333,
+          "duration_s": 0.14,
+          "midi": 86,
+          "velocity": 0.78,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": true
+        },
+        {
+          "start_s": 2.4742291666666665,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.72,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 2.7835078125,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.46,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 3.0927864583333333,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.72,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 3.4020651041666663,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.46,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 3.7113437499999997,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.72,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 4.020622395833333,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.46,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 4.175261718749999,
+          "duration_s": 0.04,
+          "midi": 91,
+          "velocity": 0.38,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 4.329901041666666,
+          "duration_s": 0.045,
+          "midi": 89,
+          "velocity": 0.72,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 4.6391796874999995,
+          "duration_s": 0.14,
+          "midi": 86,
+          "velocity": 0.78,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": true
+        },
+        {
+          "start_s": 4.793819010416666,
+          "duration_s": 0.04,
+          "midi": 91,
+          "velocity": 0.4,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        }
+      ],
+      "gain": 0.72,
+      "pan": 0.22,
+      "y_offset": 0.8,
+      "description": "Chimbal metalico rapido."
+    },
+    {
+      "name": "STRINGS",
+      "events": [
+        {
+          "start_s": 0.0,
+          "duration_s": 2.3814455729166664,
+          "midi": 53,
+          "velocity": 0.72,
+          "voice": 0,
+          "vibrato": true,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 2.4742291666666665,
+          "duration_s": 2.3814455729166664,
+          "midi": 56,
+          "velocity": 0.7,
+          "voice": 0,
+          "vibrato": true,
+          "slide_from_midi": null,
+          "open_hat": false
+        }
+      ],
+      "gain": 0.68,
+      "pan": 0.0,
+      "y_offset": 0.0,
+      "description": "Cordas com vibrato 5.2 Hz."
+    },
+    {
+      "name": "SYNTH",
+      "events": [
+        {
+          "start_s": 0.0,
+          "duration_s": 1.1443309895833333,
+          "midi": 41,
+          "velocity": 0.84,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 0.0,
+          "duration_s": 1.1752588541666664,
+          "midi": 60,
+          "velocity": 0.64,
+          "voice": 1,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 1.2371145833333332,
+          "duration_s": 1.1443309895833333,
+          "midi": 37,
+          "velocity": 0.8,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 1.2371145833333332,
+          "duration_s": 1.1752588541666664,
+          "midi": 56,
+          "velocity": 0.62,
+          "voice": 1,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 2.4742291666666665,
+          "duration_s": 1.1443309895833333,
+          "midi": 41,
+          "velocity": 0.82,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 2.4742291666666665,
+          "duration_s": 1.1752588541666664,
+          "midi": 65,
+          "velocity": 0.62,
+          "voice": 1,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 3.7113437499999997,
+          "duration_s": 1.1443309895833333,
+          "midi": 36,
+          "velocity": 0.82,
+          "voice": 0,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        },
+        {
+          "start_s": 3.7113437499999997,
+          "duration_s": 1.1752588541666664,
+          "midi": 64,
+          "velocity": 0.6,
+          "voice": 1,
+          "vibrato": false,
+          "slide_from_midi": null,
+          "open_hat": false
+        }
+      ],
+      "gain": 0.78,
+      "pan": 0.0,
+      "y_offset": 0.0,
+      "description": "Sintetizador duplo y e y2."
+    }
+  ]
+}

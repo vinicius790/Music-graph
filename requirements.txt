@@ -1,0 +1,4 @@
+# O nucleo de `music-graph` funciona 100% com a biblioteca padrao do Python >= 3.11.
+# Nenhuma instalacao e obrigatoria neste ambiente (~540 MB livres em disco).
+# Para aceleracao cientifica e renderizacao Matplotlib, instale opcionalmente:
+#   pip install -r requirements-optional.txt

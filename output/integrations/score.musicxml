@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<score-partwise version="4.0">
+  <work>
+    <work-title>Sunline Math Groove (Original)</work-title>
+  </work>
+  <part-list>
+    <score-part id="P1">
+      <part-name>LEAD</part-name>
+    </score-part>
+    <score-part id="P2">
+      <part-name>KICK</part-name>
+    </score-part>
+    <score-part id="P3">
+      <part-name>SNARE</part-name>
+    </score-part>
+    <score-part id="P4">
+      <part-name>HI-HAT</part-name>
+    </score-part>
+    <score-part id="P5">
+      <part-name>STRINGS</part-name>
+    </score-part>
+    <score-part id="P6">
+      <part-name>SYNTH</part-name>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1">
+      <attributes>
+        <divisions>24</divisions>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <direction placement="above">
+        <sound tempo="96.9999" />
+      </direction>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>16</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.000000" duration_s="0.420619" velocity="0.9000" vibrato="1" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>11</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.463918" duration_s="0.278351" velocity="0.8000" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>20</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.927836" duration_s="0.525774" velocity="0.8600" vibrato="1" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="1.546393" duration_s="0.296907" velocity="0.7800" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>19</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="1.855672" duration_s="0.482475" velocity="0.8800" vibrato="1" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>16</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="2.474229" duration_s="0.420619" velocity="0.9200" vibrato="1" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>11</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="2.938147" duration_s="0.278351" velocity="0.8400" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>20</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="3.402065" duration_s="0.525774" velocity="0.8600" vibrato="1" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="4.020622" duration_s="0.296907" velocity="0.8000" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>20</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="4.329901" duration_s="0.507217" velocity="0.8500" vibrato="1" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+  </part>
+  <part id="P2">
+    <measure number="1">
+      <attributes>
+        <divisions>24</divisions>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <direction placement="above">
+        <sound tempo="96.9999" />
+      </direction>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>9</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.000000" duration_s="0.220000" velocity="0.9500" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>9</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.927836" duration_s="0.220000" velocity="0.8600" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>9</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="1.701033" duration_s="0.220000" velocity="0.8600" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>9</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="2.474229" duration_s="0.220000" velocity="0.9500" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>9</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="3.402065" duration_s="0.220000" velocity="0.8600" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>9</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="3.865983" duration_s="0.220000" velocity="0.8600" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>9</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="4.484540" duration_s="0.220000" velocity="0.8600" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+  </part>
+  <part id="P3">
+    <measure number="1">
+      <attributes>
+        <divisions>24</divisions>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <direction placement="above">
+        <sound tempo="96.9999" />
+      </direction>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.618557" duration_s="0.160000" velocity="0.9200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="1.855672" duration_s="0.160000" velocity="0.9200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="3.092786" duration_s="0.160000" velocity="0.9200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <alter>1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="4.329901" duration_s="0.160000" velocity="0.9200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+  </part>
+  <part id="P4">
+    <measure number="1">
+      <attributes>
+        <divisions>24</divisions>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <direction placement="above">
+        <sound tempo="96.9999" />
+      </direction>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.000000" duration_s="0.045000" velocity="0.7200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.309279" duration_s="0.045000" velocity="0.4600" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.618557" duration_s="0.045000" velocity="0.7200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.927836" duration_s="0.045000" velocity="0.4600" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="1.237115" duration_s="0.045000" velocity="0.7200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="1.546393" duration_s="0.045000" velocity="0.4600" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="1.855672" duration_s="0.045000" velocity="0.7200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>5</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="2.164951" duration_s="0.140000" velocity="0.7800" vibrato="0" open_hat="1">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="2.474229" duration_s="0.045000" velocity="0.7200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="2.783508" duration_s="0.045000" velocity="0.4600" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="3.092786" duration_s="0.045000" velocity="0.7200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="3.402065" duration_s="0.045000" velocity="0.4600" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="3.711344" duration_s="0.045000" velocity="0.7200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="4.020622" duration_s="0.045000" velocity="0.4600" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="4.175262" duration_s="0.040000" velocity="0.3800" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="4.329901" duration_s="0.045000" velocity="0.7200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>5</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="4.639180" duration_s="0.140000" velocity="0.7800" vibrato="0" open_hat="1">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="4.793819" duration_s="0.040000" velocity="0.4000" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+  </part>
+  <part id="P5">
+    <measure number="1">
+      <attributes>
+        <divisions>24</divisions>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <direction placement="above">
+        <sound tempo="96.9999" />
+      </direction>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>92</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.000000" duration_s="2.381446" velocity="0.7200" vibrato="1" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>92</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="2.474229" duration_s="2.381446" velocity="0.7000" vibrato="1" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+  </part>
+  <part id="P6">
+    <measure number="1">
+      <attributes>
+        <divisions>24</divisions>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <direction placement="above">
+        <sound tempo="96.9999" />
+      </direction>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>44</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.000000" duration_s="1.144331" velocity="0.8400" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>46</duration>
+        <voice>2</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="0.000000" duration_s="1.175259" velocity="0.6400" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>44</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="1.237115" duration_s="1.144331" velocity="0.8000" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>46</duration>
+        <voice>2</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="1.237115" duration_s="1.175259" velocity="0.6200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>44</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="2.474229" duration_s="1.144331" velocity="0.8200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>46</duration>
+        <voice>2</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="2.474229" duration_s="1.175259" velocity="0.6200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>44</duration>
+        <voice>1</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="3.711344" duration_s="1.144331" velocity="0.8200" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>46</duration>
+        <voice>2</voice>
+        <notations>
+          <technical>
+            <other-technical start_s="3.711344" duration_s="1.175259" velocity="0.6000" vibrato="0" open_hat="0">music_graph_event</other-technical>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+  </part>
+</score-partwise>

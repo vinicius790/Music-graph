@@ -1,0 +1,57 @@
+{
+  "title": "Mini Arpejo C Menor (Custom JSON)",
+  "bpm": 108.0,
+  "sample_rate": 48000,
+  "loop_samples": 106667,
+  "key_signature": "C minor",
+  "layers": [
+    {
+      "name": "LEAD",
+      "gain": 0.9,
+      "pan": 0.05,
+      "y_offset": 0.0,
+      "events": [
+        {"start_s": 0.00, "duration_s": 0.25, "midi": 72, "velocity": 0.9, "vibrato": true},
+        {"start_s": 0.28, "duration_s": 0.25, "midi": 75, "velocity": 0.85},
+        {"start_s": 0.56, "duration_s": 0.25, "midi": 79, "velocity": 0.9, "vibrato": true},
+        {"start_s": 0.84, "duration_s": 0.35, "midi": 75, "velocity": 0.8},
+        {"start_s": 1.25, "duration_s": 0.30, "midi": 74, "velocity": 0.85},
+        {"start_s": 1.60, "duration_s": 0.50, "midi": 72, "velocity": 0.92, "vibrato": true}
+      ]
+    },
+    {
+      "name": "KICK",
+      "gain": 1.0,
+      "pan": 0.0,
+      "y_offset": 0.0,
+      "events": [
+        {"start_s": 0.00, "duration_s": 0.22, "midi": 31, "velocity": 0.95},
+        {"start_s": 0.55, "duration_s": 0.22, "midi": 31, "velocity": 0.85},
+        {"start_s": 1.11, "duration_s": 0.22, "midi": 31, "velocity": 0.95},
+        {"start_s": 1.66, "duration_s": 0.22, "midi": 31, "velocity": 0.88}
+      ]
+    },
+    {
+      "name": "SNARE",
+      "gain": 0.85,
+      "pan": -0.05,
+      "y_offset": 0.0,
+      "events": [
+        {"start_s": 0.55, "duration_s": 0.16, "midi": 54, "velocity": 0.9},
+        {"start_s": 1.66, "duration_s": 0.16, "midi": 54, "velocity": 0.9}
+      ]
+    },
+    {
+      "name": "SYNTH",
+      "gain": 0.72,
+      "pan": 0.0,
+      "y_offset": 0.0,
+      "events": [
+        {"start_s": 0.0, "duration_s": 1.05, "midi": 48, "velocity": 0.75, "voice": 0},
+        {"start_s": 1.1, "duration_s": 1.05, "midi": 46, "velocity": 0.75, "voice": 0},
+        {"start_s": 0.0, "duration_s": 1.05, "midi": 60, "velocity": 0.58, "voice": 1},
+        {"start_s": 1.1, "duration_s": 1.05, "midi": 58, "velocity": 0.58, "voice": 1}
+      ]
+    }
+  ]
+}
